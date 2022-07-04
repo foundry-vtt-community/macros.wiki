@@ -2,7 +2,6 @@
 
 ## 5E
 
-* NPCs_to_coin_piles
 * all_tokens_passive_perception.js
 * animate_tiny_weapons.js
 * apply_damage.js
@@ -16,6 +15,7 @@
 * initiative_with_disadvantage.js
 * lay_on_hands.js
 * monk_ki.js
+* NPCs_to_coin_piles
 * rage.js
 * random_cutting_words.js
 * random_inspiration.js
