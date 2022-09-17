@@ -38,6 +38,7 @@
 * announce_round_number.js
 * auto_script.js
 * award_party_xp.js
+* circling_lights.js
 * close_all_doors.js
 * combat_tracker_ac_hp.js
 * compendium_set_lock_and_visibility.js
@@ -55,6 +56,7 @@
 * hex_crawl_helper.js
 * import_from_compendium.js
 * jukebox.js
+* lightning_lights_effect.js
 * lock_all_doors.js
 * lock_and_unlock_players.js
 * log_troubleshooting_msg_to_console.js
