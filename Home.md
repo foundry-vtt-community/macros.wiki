@@ -15,7 +15,7 @@
 * initiative_with_disadvantage.js
 * lay_on_hands.js
 * monk_ki.js
-* NPCs_to_coin_piles
+* npcs_to_coin_piles.js
 * rage.js
 * random_cutting_words.js
 * random_inspiration.js
@@ -29,23 +29,18 @@
 
 ## AGE
 
-* first_aid.js
-
 ## Misc
 
 * actor_to_combat.js
 * ambient_light_quick_edit.js
 * announce_round_number.js
 * auto_script.js
-* award_party_xp.js
 * circling_lights.js
-* close_all_doors.js
-* combat_tracker_ac_hp.js
 * compendium_set_lock_and_visibility.js
-* convert_compendium_to_table.js
 * create_ambient_light.js
 * delete_all_templates.js
 * delete_items_not_in_folders.js
+* draw-walls-around-drawing.js
 * equip_unequip_shield.js
 * find_lights_by_color.js
 * find_selected_wall_ids.js
@@ -75,22 +70,12 @@
 
 ## Module Specific
 
-* gm_secret_skill_check.js
-* hex.js
-* pearl_of_power.js
-
 ## PF1E
-
-* award_xp.js
 
 ## PF2E
 
-* action_conceal_object.js
-* action_stand_up.js
-* action_steal.js
 * change_initiative_skill.js
 * fall_damage.js
-* repair_item.js
 * vision_configuration.js
 
 ## Roll
@@ -98,17 +83,14 @@
 * average_roll_results.js
 * character_stat_roller.js
 * chartopia_roller.js
-* mass_roll_check.js
 * roll_ammunition_die.js
 * roll_die.js
 * roll_initiatives.js
 * roll_table.js
-* token_hp.js
 * wandering_monsters.js
 
 ## Token
 
-* actor_selector.js
 * apply_prototype.js
 * bulk_change_initiative.js
 * change_disposition.js
